@@ -1,0 +1,35 @@
+.BottomNavBar {
+  position: fixed;
+  bottom: 0;
+  margin: 0 auto;
+  padding: 20px 0px;
+  width: 50%;
+  background-color: white;
+  border-top: 1px solid #E3E6DC;
+  text-align: center;
+}
+
+.BottomNavBarLinks {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.Discover, .Activity, .Profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.Discover p, .Activity p, .Profile p {
+  margin: 0;
+}
+
+.Discover p {
+  font-weight: bold;
+}
+
+.HomeIndicator {
+  margin-top: 30px;
+}

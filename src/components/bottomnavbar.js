@@ -1,4 +1,4 @@
-import "../App.css";
+import "./bottomnavbar.css";
 import GridIcon from "../assets/gridicon.png";
 import BagIcon from "../assets/bagicon.png";
 import UserIcon from "../assets/usericon.png";
