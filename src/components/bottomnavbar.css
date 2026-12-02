@@ -23,7 +23,7 @@
 }
 
 .Discover p, .Activity p, .Profile p {
-  margin: 0;
+  margin: 10px 0px;
 }
 
 .Discover p {
