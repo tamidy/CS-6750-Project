@@ -1,0 +1,62 @@
+p {
+    margin: 5px 0px;
+    font-size: 12px;
+}
+
+.ResumeSection {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.ResumeSectionText {
+    display: flex;
+    flex-direction: column;
+    margin: 0px 10px;
+}
+
+.ResumeSectionText p {
+    margin: 5px 0px;
+}
+
+.pdf {
+    font-weight: bold;
+    font-style: Bold;
+    line-height: 140%;
+    letter-spacing: 0%;
+    background-color: #EDF2E3;
+    color: #435C5C;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.PDFname {
+    font-weight: bold;
+}
+
+.Parsed {
+    color: #316349;
+}
+
+.JobDetail {
+    border-bottom: 1px solid #E3E6DC;
+    padding-bottom: 15px;
+}
+
+.JobTitle {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.Buttons {
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ReviewButton {
+    font-weight: 600;
+}
+
+.ReplaceButton {
+    color: #316349;
+}
