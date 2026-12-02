@@ -1,19 +1,22 @@
-import logo from './logo.svg';
 import './App.css';
-import TopNavBar from './components/topnavbar.js'
+import BottomNavBar from './components/bottomnavbar.js';
+import ParsedOriginalResumeCard from "./components/ParsedOriginalResumeCard.js"
+import FormaRecommendation from './components/FormaRecommendation.js';
+import OrbitRecommendation from './components/OrbitRecommendation.js';
 
 function App() {
   return (
     <section className="App">
-      <TopNavBar />
-      <header className="App-header">
-        <p>This is a test change</p>
-        <p>This is another test change</p>
-      </header>
+      <p className="time">9:41</p>
+      <p className="TopRightButtons">•••  ▰</p>
       <main>
-        <p>This is a test change</p>
-        <p>This is another test change</p>
+        <ParsedOriginalResumeCard />
+        <h1>Recommended for you</h1>
+        <p>Based on your resume's skills and experience</p>
+        <FormaRecommendation />
+        <OrbitRecommendation />
       </main>
+      <BottomNavBar />
     </section>
   );
 }
