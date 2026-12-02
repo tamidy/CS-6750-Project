@@ -1,14 +1,13 @@
-import "../App.css";
+import "./OrbitRecommendation.css";
 
 export default function OrbitRecommendation() {
   return (
     <section className="card">
-      <p>John_Doe_CV.pdf</p>
-      <p>Resume parsed</p>
-      <p>Product designer · 5 years</p>
-      <p>Figma · Prototyping · Design systems</p>
-      <p>Review extracted details</p>
-      <p>Replace</p>
+      <section className="OrbitTop">
+        <p className="OrbitJobTitle">UX designer · Microsoft</p>
+        <p className="PercentFit">89% fit</p>
+      </section>
+      <p>Remote · Not verified</p>
     </section>
   );
 }

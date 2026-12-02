@@ -1,0 +1,13 @@
+.OrbitTop{
+    display: flex;
+    justify-content: space-between;
+}
+
+.OrbitJobTitle {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.PercentFit {
+    font-weight: 600;
+}
