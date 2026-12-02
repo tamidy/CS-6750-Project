@@ -13,11 +13,12 @@
 }
 
 p {
-  margin: 0;
+    margin: 5px 0px;
+    font-size: 12px;
 }
 
 main {
-  margin: 20px;
+  margin-top: 75px;
 }
 
 .time {
@@ -39,4 +40,9 @@ main {
   padding: 20px;
   border-radius: 15px;
   box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.15);
+  margin: 15px 0px;
+}
+
+h1 {
+  margin-top: 75px;
 }

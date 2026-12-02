@@ -1,14 +1,15 @@
-import "../App.css";
+import "./FormaRecommendation.css";
 
 export default function FormaRecommendation() {
   return (
     <section className="card">
-      <p>John_Doe_CV.pdf</p>
-      <p>Resume parsed</p>
-      <p>Product designer · 5 years</p>
-      <p>Figma · Prototyping · Design systems</p>
-      <p>Review extracted details</p>
-      <p>Replace</p>
+      <section className="FormaTop">
+        <p className="CompanyName">Google</p>
+        <p className="PercentMatch">94% match</p>
+      </section>
+      <p className="JobTitle">Product designer</p>
+      <p>$140k–$170k · Remote · Verified</p>
+      <p className="JobBlurb">Matches your design systems experience</p>
     </section>
   );
 }
